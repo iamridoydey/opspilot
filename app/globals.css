@@ -1,0 +1,98 @@
+@import "tailwindcss";
+
+:root {
+  color-scheme: dark;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  min-height: 100%;
+  background: #050816;
+}
+
+body {
+  color: #e5e7eb;
+}
+
+::selection {
+  background: rgba(34, 211, 238, 0.35);
+}
+
+.scrollbar-thin::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+.scrollbar-thin::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.scrollbar-thin::-webkit-scrollbar-thumb {
+  background: #334155;
+  border-radius: 999px;
+}
+
+.markdown-body {
+  line-height: 1.7;
+}
+
+.markdown-body p {
+  margin: 0.5rem 0;
+}
+
+.markdown-body ul,
+.markdown-body ol {
+  margin: 0.75rem 0 0.75rem 1.25rem;
+}
+
+.markdown-body ul {
+  list-style: disc;
+}
+
+.markdown-body ol {
+  list-style: decimal;
+}
+
+.markdown-body a {
+  color: #67e8f9;
+  text-decoration: underline;
+}
+
+.markdown-body code:not(pre code) {
+  border: 1px solid #243244;
+  border-radius: 0.375rem;
+  background: #0f172a;
+  padding: 0.1rem 0.35rem;
+  color: #bae6fd;
+  font-size: 0.88em;
+}
+
+.markdown-body blockquote {
+  border-left: 3px solid #22d3ee;
+  margin: 0.75rem 0;
+  padding-left: 1rem;
+  color: #cbd5e1;
+}
+
+.markdown-body table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 1rem 0;
+  overflow: hidden;
+  border-radius: 0.75rem;
+}
+
+.markdown-body th,
+.markdown-body td {
+  border: 1px solid #1e293b;
+  padding: 0.65rem 0.75rem;
+  text-align: left;
+}
+
+.markdown-body th {
+  background: #111827;
+}
